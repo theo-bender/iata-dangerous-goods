@@ -58,7 +58,7 @@ def _example_declaration(*, overpacked: bool = False):
             if overpacked
             else ()
         ),
-        ship_date=date(2026, 7, 31),
+        ship_date=date(2027, 7, 31),
         technical_names=("tripotassium phosphate",),
         shipper=Party(
             name="Example Shipper",

@@ -38,7 +38,7 @@ DGR_66_2025 = RegulatoryEdition( #Previous year's DGR
     ),
 )
 
-DGR_67_2026 = RegulatoryEdition( #Current DGR
+DGR_67_2026 = RegulatoryEdition(
     edition=67,
     effective_from=date(2026, 1, 1),
     effective_through=date(2026, 12, 31),
@@ -50,6 +50,18 @@ DGR_67_2026 = RegulatoryEdition( #Current DGR
     ),
 )
 
+DGR_68_2027 = RegulatoryEdition( #Current DGR
+    edition=68,
+    effective_from=date(2027, 1, 1),
+    effective_through=date(2027, 12, 31),
+    addendum="Addendum 1",
+    verified_on=date(2026, 12, 21),
+    source_references=(
+        "IATA DGR 68th ed., Table 4.2, UN____",
+        "IATA DGR 68th ed., Packing Instruction ____",
+    ),
+)
+
 UN_3266 = DangerousGoodsDefinition(
     un_number=3266,
     proper_shipping_name="Corrosive liquid, basic, inorganic, n.o.s.",
@@ -57,7 +69,7 @@ UN_3266 = DangerousGoodsDefinition(
     subsidiary_hazards=(),
     packing_group=PackingGroup.III,
     unit=UnitOfMeasurement.LITER,
-    edition=DGR_67_2026,
+    edition=DGR_68_2027,
     technical_name_required=True,
     special_provisions=("A3","A803"),
     rules=(
@@ -115,7 +127,7 @@ UN_3316 = DangerousGoodsDefinition(
     subsidiary_hazards=(),
     packing_group=PackingGroup.II,
     unit=UnitOfMeasurement.KILOGRAM,
-    edition=DGR_67_2026,
+    edition=DGR_68_2027,
     technical_name_required=False,
     special_provisions=("A44","A163"),
     rules=(
@@ -170,7 +182,7 @@ UN_3481_CONTAINED_IN_EQUIPMENT = DangerousGoodsDefinition(
     subsidiary_hazards=(),
     packing_group=None,
     unit=UnitOfMeasurement.KILOGRAM,
-    edition=DGR_67_2026,
+    edition=DGR_68_2027,
     technical_name_required=False,
     section_determination=(
         SectionDeterminationMethod.LITHIUM_ION_BATTERY_WATT_HOURS
@@ -247,7 +259,7 @@ UN_3481_PACKED_WITH_EQUIPMENT = DangerousGoodsDefinition(
     subsidiary_hazards=(),
     packing_group=None,
     unit=UnitOfMeasurement.KILOGRAM,
-    edition=DGR_67_2026,
+    edition=DGR_68_2027,
     technical_name_required=False,
     section_determination=(
         SectionDeterminationMethod.LITHIUM_ION_BATTERY_WATT_HOURS
